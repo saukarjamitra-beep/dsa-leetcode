@@ -16,3 +16,6 @@ All solved problems organized by pattern/category.
 ## Arrays & Hashing
 - [Merge Sort for Linked List](./GeeksForGeeks/Medium/Merge%20Sort%20for%20Linked%20List) - *Medium*
 - [Sort an Array](./LeetCode/Medium/Sort%20an%20Array) - *Medium*
+
+## Uncategorized
+- [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
