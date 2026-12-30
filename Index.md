@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Linked List
+- [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
 - [Insert at Bottom of Stack](./GeeksForGeeks/Easy/Insert%20at%20Bottom%20of%20Stack) - *Easy*
 - [Add Two Numbers](./LeetCode/Medium/Add%20Two%20Numbers) - *Medium*
 - [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) - *Easy*
