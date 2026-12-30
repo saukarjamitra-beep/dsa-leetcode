@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Linked List
+- [Insert at Bottom of Stack](./GeeksForGeeks/Easy/Insert%20at%20Bottom%20of%20Stack) - *Easy*
 - [Add Two Numbers](./LeetCode/Medium/Add%20Two%20Numbers) - *Medium*
 - [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) - *Easy*
 - [Middle of the Linked List](./LeetCode/Easy/Middle%20of%20the%20Linked%20List) - *Easy*
