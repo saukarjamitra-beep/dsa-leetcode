@@ -1,20 +1,24 @@
 class Solution {
   public:
-  int i=0;
-    void add(stack<int> &st,vector<int> &vec){
+  void solve(stack<int> &st,int x){
+          if(st.size()==0){
+              st.push(x);
+              return;
+          }
+           int k=st.top();
+          st.pop();
+          solve(st,x);
+          st.push(k);
+      }
+    void reverseStack(stack<int> &st) {
         if(st.empty()){
             return;
         }
-        vec.push_back(st.top());
+        int temp=st.top();
         st.pop();
-        add(st,vec);
-        st.push(vec[i++]);
+        reverseStack(st);
+        solve(st,temp);
         
-        
-    }
-    void reverseStack(stack<int> &st) {
-        vector<int> vec;
-        add(st,vec);
         
         
     }
