@@ -22,3 +22,6 @@ All solved problems organized by pattern/category.
 
 ## Uncategorized
 - [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
+
+## Stack
+- [Reverse a Stack](./GeeksForGeeks/Medium/Reverse%20a%20Stack) - *Medium*
