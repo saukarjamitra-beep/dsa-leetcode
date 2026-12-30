@@ -24,4 +24,5 @@ All solved problems organized by pattern/category.
 - [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
 
 ## Stack
+- [Online Stock Span](./LeetCode/Medium/Online%20Stock%20Span) - *Medium*
 - [Reverse a Stack](./GeeksForGeeks/Medium/Reverse%20a%20Stack) - *Medium*
