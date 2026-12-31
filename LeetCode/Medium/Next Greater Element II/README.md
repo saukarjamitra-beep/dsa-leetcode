@@ -7,8 +7,8 @@
 | **Language** | cpp |
 | **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/next-greater-element-ii/) |
-| **Runtime** | 8 ms |
-| **Memory** | 29.2 MB |
+| **Runtime** | 9 ms |
+| **Memory** | 29.3 MB |
 
 ## Problem Description
 
