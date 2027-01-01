@@ -24,6 +24,7 @@ All solved problems organized by pattern/category.
 - [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
 
 ## Stack
+- [Valid Parentheses](./LeetCode/Easy/Valid%20Parentheses) - *Easy*
 - [Next Greater Element II](./LeetCode/Medium/Next%20Greater%20Element%20II) - *Medium*
 - [Next Greater Element I](./LeetCode/Easy/Next%20Greater%20Element%20I) - *Easy*
 - [Online Stock Span](./LeetCode/Medium/Online%20Stock%20Span) - *Medium*
