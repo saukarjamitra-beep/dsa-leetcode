@@ -17,6 +17,7 @@ All solved problems organized by pattern/category.
 - [Linked List Cycle](./LeetCode/Easy/Linked%20List%20Cycle) - *Easy*
 
 ## Arrays & Hashing
+- [Plus One](./LeetCode/Easy/Plus%20One) - *Easy*
 - [Find Pivot Index](./LeetCode/Easy/Find%20Pivot%20Index) - *Easy*
 - [Merge Sort for Linked List](./GeeksForGeeks/Medium/Merge%20Sort%20for%20Linked%20List) - *Medium*
 - [Sort an Array](./LeetCode/Medium/Sort%20an%20Array) - *Medium*
