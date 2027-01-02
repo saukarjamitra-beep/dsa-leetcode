@@ -26,6 +26,7 @@ All solved problems organized by pattern/category.
 - [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) - *Easy*
 
 ## Stack
+- [Largest Rectangle in Histogram](./LeetCode/Hard/Largest%20Rectangle%20in%20Histogram) - *Hard*
 - [Check Redundant Brackets](./GeeksForGeeks/Medium/Check%20Redundant%20Brackets) - *Medium*
 - [Valid Parentheses](./LeetCode/Easy/Valid%20Parentheses) - *Easy*
 - [Next Greater Element II](./LeetCode/Medium/Next%20Greater%20Element%20II) - *Medium*
